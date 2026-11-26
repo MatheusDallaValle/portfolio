@@ -1,264 +1,221 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dalla Valle Pages | Criação de Landing Pages de Alta Conversão</title>
     <link rel="stylesheet" href="./css/style.css">
-    <title>Portfólio</title>
-    <link rel="shortcut icon" href="./img/smile.svg" type="image/x-icon">
-    <script src="js/script.js"></script>
 </head>
 <body>
+
     <header>
         <div class="container-header">
-            <div class="portfolio">
-                Portfólio
-            </div>
-            <div class="menu">
+            <a href="#" class="logo">
+                <img src="./img/logo.png" alt="Dalla Valle Pages" onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='block';">
+                <span id="logo-fallback" style="display:none;">Dalla Valle <span>Pages</span></span>
+            </a>
+
+            <nav class="menu">
                 <ul>
-                    <li>
-                        <a href="#sobre-mim">Sobre mim</a>
-                    </li>
-                    <li>
-                        <a href="#projeto">Projetos</a>
-                    </li>
-                    <li>
-                        <a href="#servico">Serviços</a>
-                    </li>
-                    <li>
-                        <a href="#skills">Minhas skills</a>
-                    </li>
-                    <li>
-                        <a href="#certificados">Certificados</a>
-                    </li>
+                    <li><a href="#sobre">Diferenciais</a></li>
+                    <li><a href="#projetos">Portfólio</a></li>
+                    <li><a href="#servicos">Soluções</a></li>
+                    <li><a href="#contato" class="btn-nav">Solicitar Orçamento</a></li>
                 </ul>
-            </div>
+            </nav>
         </div>
     </header>
 
-    <main class="container-empty1">
-        <div class="section-empty1">
-            <div class="information">
-                <div class="name">
-                   <h1>Olá, eu sou o <br> Matheus Gabriel <b>Dalla Valle</b> :)</h1>
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Especialistas em Conversão</span>
+                    <h1>Transforme visitantes em clientes com <span>Landing Pages</span> rápidas e estratégicas.</h1>
+                    <p>Desenvolvemos páginas sob medida com código limpo, carregamento ultrarrápido e design focado em gerar mais vendas e contatos para o seu negócio.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/5544991287615?text=Ol%C3%A1!%20Gostaria%20de%20or%C3%A7ar%20uma%20Landing%20Page." target="_blank" rel="noopener noreferrer" class="btn-primary">
+                            Orçar minha Landing Page
+                        </a>
+                        <a href="#projetos" class="btn-secondary">
+                            Ver Projetos
+                        </a>
+                    </div>
                 </div>
-                <div class="profission">
-                    Desenvolvedor Front-End
-                </div>
-                <div class="buttons">
-                    <a id="buttom-bggreen" class="buttom-bggreen" href="#" onclick="buttomclicar()" onmouseenter="buttomentrar()" onmouseout="buttomsair()">Download CV</a>
-                    <a id="buttom-bgblack" class="buttom-bgblack" href="#" onclick="buttomclicar2()" onmouseenter="buttomentrar2()" onmouseout="buttomsair2()">Entrar em contato</a>
-                </div>
-                
-            </div>
-            <div class="image">
-                <img src="./img/img_header.svg" alt="image-header">
-            </div>
-        </div>
-    </main>
 
-    <main id="sobre-mim" class="container-empty2">
-        <div class="section-empty2">
-            <div class="sobremim">
-                <div class="tittle-sobremim">
-                    <h1>Sobre mim</h1>
-                </div>
-                <div class="text-sobremim">
-                    <p>Meu nome é Matheus Gabriel Dalla Valle tenho 18 anos e Sou um Desenvolvedor de Landing pages que trabalha usando HTMl5, CSS3 e JavaScript Puro para melhor otimização do seu site e melhor rankeamento nas buscas, tudo por um valor bem acessivel!</p>
+                <div class="hero-image">
+                    <img src="./img/img_header.svg" alt="Criação de Landing Pages Dalla Valle Pages">
                 </div>
             </div>
-            <div class="contatos">
-                <a class="myname" href="">
-                    <div class="img-contatos">
-                        <img src="./img/smile.svg" alt="emoji de rosto">
-                    </div>
-                    <h3>Meu Nome</h3>
-                    <p>Matheus Gabriel</p>
-                </a>
-                <a class="email" target="_blank" href="mailto:matheusgabrieldalla@gmail.com?subject=criação de sites">
-                    <div class="img-contatos">
-                        <img src="./img/email.svg" alt="email">
-                    </div>
-                    <h3>E-mail</h3>
-                    <p>matheusgabrieldallavalle1@gmail.com</p>
-                </a>
-                <a class="instagram" target="_blank" href="https://www.instagram.com/dallavalle.dev/">
-                    <div class="img-contatos">
-                        <img src="./img/instagram.svg" alt="instagram">
-                    </div>
-                    <h3>Instagram</h3>
-                    <p>@dallavalle.dev</p>
-                </a>
-                <a class="phone" target="_blank" href="https://wa.me/5544991287615">
-                    <div class="img-contatos">
-                        <img src="./img/phone.svg" alt="telefone">
-                    </div>
-                    <h3>Telefone</h3>
-                    <p>(44) 99128-7615</p>
-                </a>
-            </div>
-        </div>
-    
-    </main>
+        </section>
 
-    <main id="projeto" class="container-empty3">
-        <div class="section-empty3">
-            <div class="tittle-projetos">
-                <h1>Projetos</h1>
-            </div>
-            <div class="row">
-                <div id="projeto1" class="project" >
-                    <a target="_blank" href="https://dallaval.github.io/La-Pizza/" >
-                        <div class="img-projeto">
-                            <p>LA P<h class="iyellow">I</h><h class="zred">Z</h><h class="zgreen">Z</h>A</p>
-                        </div>
-                        <h2 id="tituloprojeto1" >La Pizza</h2>
-                        <p class="text-project">Tecnologias: HTML, CSS e JS.</p>
-                    </a>
+        <!-- SOBRE A MARCA / DIFERENCIAIS -->
+        <section id="sobre" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Por que escolher a Dalla Valle Pages?</span>
+                    <h2>Performance máxima sem depender de plataformas pesadas</h2>
+                    <p>Diferente de construtores genéricos que deixam seu site lento e fazem você perder cliques nos anúncios, construímos sua página com <strong>HTML5, CSS3 e JavaScript puro</strong>. O resultado é carregamento instantâneo, melhor posicionamento no Google e mais leads no seu WhatsApp.</p>
                 </div>
-                <div id="projeto2" class="project" >
-                    <a target="_blank" href="https://dallaval.github.io/DesignDeInteriores/">
-                        <div class="img-projeto">
-                            <img class="HomeYou" src="./img/HOMEYOU.png" alt="HomeYou">
-                        </div>
-                        <h2>HomeYou</h2>
-                        <p class="text-project">Tecnologias: HTML e CSS</p>
-                    </a>
-                </div>
-                <div id="projeto3" class="project" >
-                    <a target="_blank" href="https://fatechmendes.com.br/">
-                        <div class="img-projeto">
-                            <img class="FATECH" src="./img/fatech.png" alt="">
-                        </div>
-                        <h2>FATECH</h2>
-                        <p class="text-project">Tecnologias: HTML e CSS.</p>
-                    </a>
-                </div>
-            </div>
-            <div class="row2">
-                <div id="projeto-4"  class="project">
-                    <a href="#">
-                        <div  id="img-emconstrucao" class="img-projeto img-embreve">
-                            <img onmouseenter="entrar()" onmouseout="sair()" id="imagem-emconstrucao" src="./img/imagem-projetoemandamento.jpeg" alt="">
-                        </div>
-                        <h2 id="h2-emconstrucao">Em Breve</h2>
-                        <p class="text-project">Em Breve</p>
-                    </a>
-                </div>
-                <div id="projeto-5" class="project">
-                    <a href="#">
-                        <div id="img-emconstrucao2" class="img-projeto img-embreve">
-                            <img onmouseenter="entrar2()" onmouseout="sair2()" id="imagem-emconstrucao2" src="./img/imagem-projetoemandamento.jpeg" alt="">
-                        </div>
-                        <h2 id="h2-emconstrucao2">Em Breve</h2>
-                        <p class="text-project">Em Breve</p>
-                    </a>
-                </div>
-                <div id="projeto-6" class="project">
-                    <a href="#">
-                        <div id="img-emconstrucao3" class="img-projeto img-embreve">
-                            <img onmouseenter="entrar3()" onmouseout="sair3()" id="imagem-emconstrucao3" src="./img/imagem-projetoemandamento.jpeg" alt="">
-                        </div>
-                        <h2 id="h2-emconstrucao3">Em Breve</h2>
-                        <p class="text-project">Em Breve</p>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </main>
 
-    <main id="servico" class="container-empty4">
-        <div class="section-empty4">
-            <div class="tittle-servicos">
-                <h1>Serviços</h1>
-            </div>
-            <div class="row-servicos">
-                <div class="servico">
-                    <div class="conteudo-servico">
-                        <div class="img-servicos">
-                            <img src="./img/code.svg" alt="">
-                        </div>
-                        <h1>Criação <br>de sites</h1>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <h3>100%</h3>
+                        <p>Código otimizado e leve</p>
                     </div>
-                </div>
-                <div class="servico">
-                    <div class="conteudo-servico">
-                        <div class="img-servicos">
-                            <img src="./img/smartphone.svg" alt="">
-                        </div>
-                        <h1>Sites <br>responsivos</h1>
+                    <div class="metric-card">
+                        <h3>Mobile First</h3>
+                        <p>Perfeita em qualquer celular</p>
+                    </div>
+                    <div class="metric-card">
+                        <h3>Foco em ROI</h3>
+                        <p>Estrutura pensada para tráfego pago</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </main>
+        </section>
 
-    <main id="skills" class="container-empty5">
-        <div class="section-empty5">
-            <div class="tittle-skills">
-                <h1>Minhas skills</h1>
-            </div>
-            <div class="row-skills">
-                <div class="img-skills">
-                    <img src="./img/icon-html.svg" alt="">
+        <!-- PORTFÓLIO DE PROJETOS -->
+        <section id="projetos" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Nosso Trabalho</span>
+                    <h2>Projetos Desenvolvidos</h2>
+                    <p>Confira alguns modelos e páginas criadas com foco em design moderno e experiência do usuário.</p>
                 </div>
-                <div class="img-skills">
-                    <img src="./img/icon-css3.svg" alt="">
-                </div>
-                <div class="img-skills">
-                    <img src="./img/icon-javascript.svg" alt="">
-                </div>
-            </div>
-        </div>
-    </main>
 
-    <main id="certificados" class="container-empty6">
-        <div class="section-empty6">
-            <div class="tittle-certificados">
-                <h1>Certificados</h1>
-            </div>
-            <div class="row-certificados">
-                <div class="img-certificados">
-                    <img src="./img/certificados/github.png" alt="github certificado alura">
+                <div class="projects-grid">
+                    <!-- Projeto 1 -->
+                    <article class="project-card">
+                        <div class="project-thumb logo-text-thumb">
+                            <p>LA <span class="iyellow">P</span> <span class="zred">I</span> <span class="zgreen">Z</span> Z A</p>
+                        </div>
+                        <div class="project-info">
+                            <span class="tag">Delivery & Gastronomia</span>
+                            <h3>La Pizza</h3>
+                            <p>Landing page interativa para pizzaria com foco em pedidos rápidos e cardápio visual.</p>
+                            <a href="https://wa.me/5544991287615?text=Ol%C3%A1!%20Vi%20o%20projeto%20La%20Pizza%20e%20quero%20uma%20Landing%20Page%20nesse%20estilo." target="_blank" rel="noopener noreferrer" class="project-link">Quero um projeto assim &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 2 -->
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <img src="./img/HOMEYOU.png" alt="Projeto HomeYou" class="contain-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="tag">Arquitetura & Interiores</span>
+                            <h3>HomeYou</h3>
+                            <p>Página institucional moderna para apresentação de ambientes, portfólio e captação de clientes.</p>
+                            <a href="https://wa.me/5544991287615?text=Ol%C3%A1!%20Vi%20o%20projeto%20HomeYou%20e%20quero%20uma%20Landing%20Page%20nesse%20estilo." target="_blank" rel="noopener noreferrer" class="project-link">Quero um projeto assim &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 3 -->
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <img src="./img/fatech.png" alt="Projeto FATECH" class="contain-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="tag">Tecnologia & Educação</span>
+                            <h3>FATECH</h3>
+                            <p>Interface limpa e estruturada para divulgação de cursos, eventos e captação de inscritos.</p>
+                            <a href="https://wa.me/5544991287615?text=Ol%C3%A1!%20Vi%20o%20projeto%20FATECH%20e%20quero%20uma%20Landing%20Page%20nesse%20estilo." target="_blank" rel="noopener noreferrer" class="project-link">Quero um projeto assim &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 4 (Em breve) -->
+                    <article class="project-card coming-soon">
+                        <div class="project-thumb">
+                            <img src="./img/imagem-projetoemandamento.jpeg" alt="Novo case em desenvolvimento">
+                        </div>
+                        <div class="project-info">
+                            <span class="tag">Novo Case</span>
+                            <h3>Em Breve</h3>
+                            <p>Nova landing page de alta conversão sendo finalizada para cliente.</p>
+                        </div>
+                    </article>
                 </div>
-                <div class="img-certificados">
-                    <img src="./img/certificados/html-1.png" alt="html5 e css3 certificado alura">
+            </div>
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section id="servicos" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">O que fazemos</span>
+                    <h2>Soluções para escalar seu negócio</h2>
                 </div>
-                <div class="img-certificados">
-                    <img src="./img/certificados/html-2.png" alt="html5 e css3 certificado alura">
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <img src="./img/code.svg" alt="Criação de Landing Pages">
+                        </div>
+                        <h3>Landing Pages Sob Medida</h3>
+                        <p>Páginas exclusivas criadas do zero para lançamentos, infoprodutos, prestadores de serviço e empresas locais.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <img src="./img/smartphone.svg" alt="Design Responsivo">
+                        </div>
+                        <h3>100% Responsivo e Rápido</h3>
+                        <p>Mais de 80% dos acessos vêm do celular. Garantimos navegação fluida, botões estratégicos e carregamento veloz.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <img src="./img/icon-javascript.svg" alt="Otimização e SEO">
+                        </div>
+                        <h3>Otimização para Tráfego e SEO</h3>
+                        <p>Estrutura preparada para Google Ads, Meta Ads, Pixel de conversão e melhor ranqueamento nas buscas.</p>
+                    </div>
                 </div>
             </div>
-            <div class="row-certificados">
-                <div class="img-certificados">
-                    <img src="./img/certificados/html-3.png" alt="html5 e css3 certificado alura">
+        </section>
+
+        <!-- CONTATO / CTA FINAL -->
+        <section id="contato" class="contact">
+            <div class="container">
+                <div class="cta-box">
+                    <h2>Pronto para ter uma página que vende por você 24h por dia?</h2>
+                    <p>Entre em contato agora mesmo e receba uma proposta personalizada para o seu projeto.</p>
+                    
+                    <div class="contact-cards">
+                        <a href="https://wa.me/5544991287615?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Landing%20Page." target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <div class="icon-circle">
+                                <img src="./img/phone.svg" alt="WhatsApp">
+                            </div>
+                            <div>
+                                <span>WhatsApp Comercial</span>
+                                <strong>(44) 99128-7615</strong>
+                            </div>
+                        </a>
+
+                        <a href="https://instagram.com/dallavallepages" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <div class="icon-circle">
+                                <img src="./img/instagram.svg" alt="Instagram">
+                            </div>
+                            <div>
+                                <span>Instagram</span>
+                                <strong>@dallavallepages</strong>
+                            </div>
+                        </a>
+                    </div>
                 </div>
-                <div class="img-certificados">
-                    <img src="./img/certificados/html-4.png" alt="html5 e css3 certificado alura">
-                </div>
-                <div class="img-certificados">
-                    <img src="./img/certificados/html-5.png" alt="html5 e css3 certificado alura">
-                </div>
             </div>
-        </div>
-        <div class="row-certificados">
-            <div class="img-certificados">
-                <img src="./img/certificados/js-1.png" alt="JavaScript certificado alura">
-            </div>
-            <div class="img-certificados">
-                <img src="./img/certificados/js-2.png" alt="JavaScript certificado alura">
-            </div>
-            <div class="img-certificados">
-                <img src="./img/certificados/js-3.png" alt="JavaScript certificado alura">
-            </div>
-        </div>
+        </section>
     </main>
 
     <footer>
-        <p>Orgulhosamente feito por <h class="footer-green">Matheus Gabriel Dalla Valle</h></p>
+        <div class="container">
+            <p>&copy; <span id="current-year">2026</span> <strong>Dalla Valle <span>Pages</span></strong>. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
-
-    
-
+    <script src="./js/script.js"></script>
 </body>
 </html>
