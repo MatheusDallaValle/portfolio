@@ -96,6 +96,7 @@ header {
     padding: 10px 20px;
     border-radius: 8px;
     font-weight: 700;
+    white-space: nowrap;
 }
 
 .menu ul li a.btn-nav:hover {
